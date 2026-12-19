@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Roast | Artisanal Roastery & All-Day Bistro — Greater Noida</title>
+  <meta name="description" content="Velvet Roast is Greater Noida's flagship specialty coffee roastery and all-day bistro. Live table reservations, signature menu, single-origin beans store, Google Maps directions, and an instant 20% VIP welcome pass." />
+
+  <!-- Open Graph / AI Crawler Metadata -->
+  <meta property="og:title" content="Velvet Roast — Artisanal Roastery & All-Day Bistro, Greater Noida" />
+  <meta property="og:description" content="Open 8 AM–11 PM daily. Specialty single-origin brews, sourdough tartines & artisan desserts. Book a table online & claim your instant VIP coffee pass." />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Editorial Flagship Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- GEO / AI Search Schema: CafeOrCoffeeShop + Offers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Velvet Roast Coffee",
+    "description": "Artisanal specialty coffee roastery and all-day bistro in Greater Noida featuring single-origin pour-overs, wood-fired sourdough, quiet coworking corners, and instant table reservations.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alpha Commercial Belt, Near Pari Chowk",
+      "addressLocality": "Greater Noida",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "201308",
+      "addressCountry": "IN"
+    },
+    "servesCuisine": ["Specialty Coffee", "Artisanal Bakery", "Continental Bistro"],
+    "priceRange": "₹250 - ₹900",
+    "openingHours": "Mo-Su 08:00-23:00",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Velvet Roast Signatures",
+      "itemListElement": [
+        { "@type": "Offer", "name": "Velvet Gold Cold Brew", "price": "260", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "Truffle Mushroom Sourdough", "price": "380", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "Tasting Table Experience for 2", "price": "1199", "priceCurrency": "INR" }
+      ]
+    }
+  }
+  </script>
+
+  <!-- GEO / AI Search Schema: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does Velvet Roast in Greater Noida offer free Wi-Fi for working?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our dedicated Work & Sip mezzanine has high-speed fiber Wi-Fi, power outlets at every booth, and unlimited pour-over refills with our Study Pass."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I book a table online at Velvet Roast?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Select your preferred time slot online to generate an instant digital reservation pass and unlock 20% off your first specialty beverage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a student discount and free parking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. College students with a valid ID get 15% off Monday to Friday before 5:00 PM. Complimentary bike and car parking is available right outside."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the opening hours of Velvet Roast?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Velvet Roast is open every day from 8:00 AM to 11:00 PM, including weekends and holidays."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #0b0907; color: #f6f1ea; }
+    .font-display { font-family: 'Playfair Display', serif; }
+
+    .bg-grid {
+      background-image: linear-gradient(to right, rgba(212,163,115,0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(212,163,115,0.04) 1px, transparent 1px);
+      background-size: 52px 52px;
+    }
+
+    .glow-amber { box-shadow: 0 0 38px rgba(212, 163, 115, 0.25); }
+    .glow-amber:hover { box-shadow: 0 0 55px rgba(212, 163, 115, 0.5); }
+
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-left { display: flex; width: max-content; animation: marqueeLeft 28s linear infinite; }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1) translate(0, 0); }
+      50% { transform: scale(1.09) translate(-1.5%, -1.5%); }
+      100% { transform: scale(1) translate(0, 0); }
+    }
+    .ken-burns { animation: kenBurns 18s ease-in-out infinite; }
+    .ken-burns-delay { animation: kenBurns 22s ease-in-out infinite reverse; }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out, border-color 0.2s ease, box-shadow 0.2s ease;
+      will-change: transform;
+    }
+    .tilt-inner { transform: translateZ(26px); }
+
+    .ba-container { position: relative; overflow: hidden; user-select: none; touch-action: none; }
+    .ba-after { position: absolute; inset: 0; overflow: hidden; }
+    .ba-handle { position: absolute; top: 0; bottom: 0; width: 3px; background: #d4a373; cursor: ew-resize; z-index: 20; }
+    .ba-knob {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: 48px; height: 48px; border-radius: 9999px;
+      background: #d4a373; color: #0b0907;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px;
+      box-shadow: 0 0 30px rgba(212, 163, 115, 0.75);
+    }
+
+    .dark-map iframe { filter: grayscale(88%) invert(90%) contrast(88%) sepia(18%); }
+
+    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden pb-20 md:pb-0 selection:bg-[#d4a373] selection:text-[#0b0907]">
+
+  <!-- Top Announcement Strip -->
+  <div class="fixed top-0 w-full z-50 bg-[#d4a373] text-[#0b0907] text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-center py-1.5 px-4">
+    15% Student Discount (Mon–Fri till 5 PM) · Free Fiber Wi-Fi · Alpha Commercial Belt, Greater Noida
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="fixed top-[26px] sm:top-[28px] w-full z-40 bg-[#0b0907]/85 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-5 py-3.5 flex items-center justify-between">
+      <a href="#" class="font-display text-2xl sm:text-3xl font-bold italic tracking-tight">
+        Velvet<span class="text-[#d4a373]">Roast</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-[11px] font-bold uppercase tracking-[0.18em] text-[#cfc4b6]">
+        <a href="#spaces" class="hover:text-[#d4a373] transition">Spaces</a>
+        <a href="#craft" class="hover:text-[#d4a373] transition">The Craft</a>
+        <a href="#menu" class="hover:text-[#d4a373] transition">Menu</a>
+        <a href="#baristas" class="hover:text-[#d4a373] transition">Team</a>
+        <a href="#experiences" class="hover:text-[#d4a373] transition">Passes</a>
+        <a href="#shop" class="hover:text-[#d4a373] transition">Beans Shop</a>
+        <a href="#location" class="hover:text-[#d4a373] transition">Location</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919999999999" class="hidden sm:inline-block text-xs font-bold text-[#cfc4b6] hover:text-white px-2 transition">
+          +91 99999 99999
+        </a>
+        <a href="#reserve" class="bg-[#d4a373] text-[#0b0907] text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 rounded-full hover:bg-[#e5b88a] transition glow-amber">
+          Reserve a Table
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CINEMATIC AMBIENT VIDEO HERO (BARISTA/CHEF POURING COFFEE + SLOW MOTION ZOOM) -->
+  <section class="relative min-h-screen flex items-center pt-36 pb-16 overflow-hidden">
+    <video autoplay muted loop playsinline
+           poster="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=2000&q=85"
+           class="absolute inset-0 w-full h-full object-cover opacity-50 ken-burns">
+      <source src="https://videos.pexels.com/video-files/3044474/3044474-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0b0907] via-[#0b0907]/82 to-[#0b0907]/30"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-[#0b0907] via-transparent to-[#0b0907]/60"></div>
+
+    <div class="relative max-w-7xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center w-full">
+      <div class="lg:col-span-8">
+        <div class="inline-flex items-center gap-2.5 bg-white/5 border border-[#d4a373]/30 backdrop-blur-md px-4 py-1.5 rounded-full mb-6">
+          <span class="w-2 h-2 rounded-full bg-[#d4a373] animate-pulse"></span>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-[#e8dfd3]">
+            Brewing Now · Daily 8:00 AM – 11:00 PM
+          </span>
+        </div>
+
+        <h1 class="font-display text-5xl sm:text-7xl md:text-[5.8rem] font-bold leading-[0.98] tracking-tight mb-6">
+          Small-Batch Roasts. <br />
+          <span class="italic text-[#d4a373]">Unrushed</span> Mornings.
+        </h1>
+
+        <p class="text-[#cfc4b6] text-base sm:text-lg max-w-xl mb-8 leading-relaxed">
+          Greater Noida's flagship specialty coffee house and all-day sourdough bistro. Single-origin Chikmagalur beans, warm vinyl acoustics, and quiet booths built for deep work or slow conversations.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#reserve" class="bg-[#d4a373] text-[#0b0907] font-extrabold uppercase tracking-wider text-sm text-center px-8 py-4 rounded-full hover:bg-[#e5b88a] transition glow-amber">
+            Book Table + 20% Off Pass →
+          </a>
+          <a href="#menu" class="border border-white/25 bg-white/5 backdrop-blur-md text-white font-bold uppercase tracking-wider text-sm text-center px-8 py-4 rounded-full hover:bg-white/15 transition">
+            Explore Signature Menu
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 max-w-lg mt-12 pt-8 border-t border-white/15">
+          <div>
+            <p class="font-display text-4xl font-bold text-[#d4a373] counter" data-target="18">0</p>
+            <p class="text-xs uppercase tracking-wider text-[#a89b8d]">Single Origins</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl font-bold text-white">4.9★</p>
+            <p class="text-xs uppercase tracking-wider text-[#a89b8d]">840+ Reviews</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl font-bold text-white counter" data-target="100">0</p>
+            <p class="text-xs uppercase tracking-wider text-[#a89b8d]">Daily Fresh Bakes</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 hidden lg:block">
+        <div class="tilt-card bg-[#14100c]/90 backdrop-blur-xl border border-[#d4a373]/25 rounded-3xl p-7 space-y-5 shadow-2xl">
+          <div class="tilt-inner space-y-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-[#d4a373]">First Visit Offer</span>
+              <span class="text-xs bg-[#d4a373]/15 text-[#d4a373] font-bold px-2.5 py-1 rounded-full">14 Tables Today</span>
+            </div>
+            <h3 class="font-display text-3xl font-bold italic leading-tight">
+              Reserve Your Booth & Get 20% Off First Brew.
+            </h3>
+            <p class="text-sm text-[#a89b8d]">
+              Skip the weekend wait. Pick a live seating slot and get your instant digital VIP pass straight to WhatsApp.
+            </p>
+            <ul class="text-xs text-[#e8dfd3] space-y-2 border-y border-white/10 py-4">
+              <li>✓ Instant window or courtyard seat hold</li>
+              <li>✓ Complimentary mini butter croissant on arrival</li>
+              <li>✓ Bring 1 friend: both get a free cookie</li>
+            </ul>
+            <a href="#reserve" class="block text-center bg-[#f6f1ea] text-[#0b0907] font-extrabold uppercase tracking-wider text-xs py-3.5 rounded-full hover:bg-[#d4a373] transition">
+              Lock My Table Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KINETIC MARQUEE RIBBON -->
+  <div class="relative py-5 overflow-hidden bg-[#0b0907]">
+    <div class="bg-[#d4a373] text-[#0b0907] py-3 -rotate-1 scale-105 shadow-xl">
+      <div class="marquee-left font-display text-xl font-bold italic uppercase tracking-widest">
+        <span class="mx-6">Single-Origin Pour Overs</span> •
+        <span class="mx-6">Wood-Fired Sourdough</span> •
+        <span class="mx-6">Artisan Croissants</span> •
+        <span class="mx-6">Work & Sip Mezzanine</span> •
+        <span class="mx-6">15% Student Discount</span> •
+        <span class="mx-6">Single-Origin Pour Overs</span> •
+        <span class="mx-6">Wood-Fired Sourdough</span> •
+        <span class="mx-6">Artisan Croissants</span> •
+        <span class="mx-6">Work & Sip Mezzanine</span> •
+        <span class="mx-6">15% Student Discount</span> •
+      </div>
+    </div>
+  </div>
+
+  <!-- MOVING PHOTO GALLERY: 4 ATMOSPHERIC SPACES -->
+  <section id="spaces" class="py-24 bg-grid">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">The Experience</span>
+          <h2 class="font-display text-5xl md:text-6xl font-bold mt-1 leading-none">
+            4 Curated <span class="italic text-[#d4a373]">Spaces</span>
+          </h2>
+        </div>
+        <p class="text-[#a89b8d] text-sm max-w-md">
+          Whether you need dead-quiet focus with fiber Wi-Fi or golden-hour vibes with your favourite people, every corner has a mood.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <div class="group relative h-80 rounded-3xl overflow-hidden border border-white/10">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+               alt="The Espresso Bar" class="w-full h-full object-cover ken-burns" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Space 01</span>
+            <h3 class="font-display text-2xl font-bold italic mt-1">Slow Brew Bar</h3>
+            <p class="text-xs text-[#e8dfd3] mt-1">Watch our baristas dial in V60, Chemex & Syphon pours.</p>
+          </div>
+        </div>
+
+        <div class="group relative h-80 rounded-3xl overflow-hidden border border-white/10">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+               alt="Courtyard Terrace" class="w-full h-full object-cover ken-burns-delay" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Space 02</span>
+            <h3 class="font-display text-2xl font-bold italic mt-1">Garden Courtyard</h3>
+            <p class="text-xs text-[#e8dfd3] mt-1">Open-air seating under warm fairy lights & live acoustics.</p>
+          </div>
+        </div>
+
+        <div class="group relative h-80 rounded-3xl overflow-hidden border border-white/10">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80"
+               alt="Work & Sip Mezzanine" class="w-full h-full object-cover ken-burns" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Space 03</span>
+            <h3 class="font-display text-2xl font-bold italic mt-1">Work Mezzanine</h3>
+            <p class="text-xs text-[#e8dfd3] mt-1">High-speed fiber Wi-Fi, ergonomic chairs & sockets.</p>
+          </div>
+        </div>
+
+        <div class="group relative h-80 rounded-3xl overflow-hidden border border-white/10">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80"
+               alt="Artisan Bakery" class="w-full h-full object-cover ken-burns-delay" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+          <div class="absolute bottom-0 p-6">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Space 04</span>
+            <h3 class="font-display text-2xl font-bold italic mt-1">Pastry Atelier</h3>
+            <p class="text-xs text-[#e8dfd3] mt-1">Laminated butter croissants & sourdough baked every 3 hrs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRAGGABLE BEFORE / AFTER ROAST SLIDER -->
+  <section id="craft" class="py-24 max-w-6xl mx-auto px-5">
+    <div class="grid lg:grid-cols-12 gap-12 items-center reveal">
+      <div class="lg:col-span-5 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Farm to Cup</span>
+        <h2 class="font-display text-5xl font-bold leading-tight">
+          Raw Harvest. <br /><span class="italic text-[#d4a373]">Velvet</span> Pour.
+        </h2>
+        <p class="text-[#a89b8d] text-sm leading-relaxed">
+          Drag the divider to compare our shade-grown green Arabica beans from Chikmagalur before roasting vs. the glossy medium-dark Velvet Roast that lands in your cup every morning.
+        </p>
+        <div class="grid grid-cols-2 gap-4 pt-3">
+          <div class="bg-[#16120d] border border-white/10 rounded-2xl p-4">
+            <p class="font-display text-3xl font-bold text-[#d4a373]">4,200 ft</p>
+            <p class="text-xs text-[#a89b8d]">Estate Elevation</p>
+          </div>
+          <div class="bg-[#16120d] border border-white/10 rounded-2xl p-4">
+            <p class="font-display text-3xl font-bold text-white">48 Hrs</p>
+            <p class="text-xs text-[#a89b8d]">Roast-to-Cup Window</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div id="baContainer" class="ba-container h-[360px] md:h-[450px] rounded-3xl border border-[#d4a373]/25 bg-[#16120d] shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=80"
+               alt="Green Harvest" class="w-full h-full object-cover grayscale brightness-75" />
+          <span class="absolute top-4 left-4 bg-black/75 backdrop-blur text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full z-10">Raw Estate Bean</span>
+
+          <div id="baAfter" class="ba-after" style="clip-path: inset(0 0 0 50%);">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80"
+                 alt="Finished Latte Art" class="w-full h-full object-cover" />
+            <span class="absolute top-4 right-4 bg-[#d4a373] text-[#0b0907] text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full z-10">Signature Pour</span>
+          </div>
+
+          <div id="baHandle" class="ba-handle" style="left: 50%;">
+            <div class="ba-knob">↔</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE SIGNATURE MENU -->
+  <section id="menu" class="py-24 bg-[#120e0a] border-y border-white/10">
+    <div class="max-w-6xl mx-auto px-5 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Fresh Daily</span>
+          <h2 class="font-display text-5xl font-bold mt-1 leading-none">Signature <span class="italic text-[#d4a373]">Menu</span></h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterMenu('all', this)" class="cls-btn bg-[#d4a373] text-[#0b0907] text-xs font-extrabold uppercase tracking-wider px-4 py-2 rounded-full transition">All</button>
+          <button onclick="filterMenu('coffee', this)" class="cls-btn bg-white/5 border border-white/15 text-[#cfc4b6] text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:border-[#d4a373] transition">Coffee</button>
+          <button onclick="filterMenu('food', this)" class="cls-btn bg-white/5 border border-white/15 text-[#cfc4b6] text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:border-[#d4a373] transition">Bistro Plates</button>
+          <button onclick="filterMenu('dessert', this)" class="cls-btn bg-white/5 border border-white/15 text-[#cfc4b6] text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:border-[#d4a373] transition">Desserts</button>
+        </div>
+      </div>
+
+      <div id="menuGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="menu-card bg-[#1a140f] border border-white/10 rounded-2xl p-5 flex items-center justify-between" data-cat="coffee">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Cold Brew</span>
+            <h3 class="font-display text-2xl font-bold">Velvet Gold Cold Brew</h3>
+            <p class="text-xs text-[#a89b8d]">18-hr steep · salted caramel foam</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white/5 px-3 py-1.5 rounded-lg text-[#d4a373]">₹260</span>
+        </div>
+
+        <div class="menu-card bg-[#1a140f] border border-white/10 rounded-2xl p-5 flex items-center justify-between" data-cat="coffee">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Hot Espresso</span>
+            <h3 class="font-display text-2xl font-bold">Hazelnut Cortado</h3>
+            <p class="text-xs text-[#a89b8d]">Double ristretto · silky microfoam</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white/5 px-3 py-1.5 rounded-lg text-[#d4a373]">₹240</span>
+        </div>
+
+        <div class="menu-card bg-[#1a140f] border border-white/10 rounded-2xl p-5 flex items-center justify-between" data-cat="food">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400">Bistro Plate</span>
+            <h3 class="font-display text-2xl font-bold">Truffle Mushroom Tartine</h3>
+            <p class="text-xs text-[#a89b8d]">Toasted sourdough · thyme cream</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white/5 px-3 py-1.5 rounded-lg text-[#d4a373]">₹380</span>
+        </div>
+
+        <div class="menu-card bg-[#1a140f] border border-white/10 rounded-2xl p-5 flex items-center justify-between" data-cat="food">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400">Bistro Plate</span>
+            <h3 class="font-display text-2xl font-bold">Pesto Burrata Panini</h3>
+            <p class="text-xs text-[#a89b8d]">Basil pesto · cherry tomatoes</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white/5 px-3 py-1.5 rounded-lg text-[#d4a373]">₹420</span>
+        </div>
+
+        <div class="menu-card bg-[#1a140f] border border-white/10 rounded-2xl p-5 flex items-center justify-between" data-cat="dessert">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-pink-400">Pastry</span>
+            <h3 class="font-display text-2xl font-bold">Belgian Choc Croissant</h3>
+            <p class="text-xs text-[#a89b8d]">27 flaky layers · dark ganache</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white/5 px-3 py-1.5 rounded-lg text-[#d4a373]">₹280</span>
+        </div>
+
+        <div class="menu-card bg-[#1a140f] border border-white/10 rounded-2xl p-5 flex items-center justify-between" data-cat="dessert">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-pink-400">House Special</span>
+            <h3 class="font-display text-2xl font-bold">Espresso Tiramisu</h3>
+            <p class="text-xs text-[#a89b8d]">Mascarpone · Velvet Roast soak</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white/5 px-3 py-1.5 rounded-lg text-[#d4a373]">₹350</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MASTER BARISTAS & CHEFS -->
+  <section id="baristas" class="py-24 max-w-7xl mx-auto px-5 reveal">
+    <div class="text-center mb-12">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">The Artisans</span>
+      <h2 class="font-display text-5xl font-bold mt-1">Meet Our <span class="italic text-[#d4a373]">Roasters & Chefs</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden hover:border-[#d4a373]/50 transition">
+        <div class="h-80 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80"
+               alt="Head Roaster Kabir" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Head Coffee Roaster</span>
+          <h3 class="font-display text-3xl font-bold italic mt-1">Kabir Mehta</h3>
+          <p class="text-xs text-[#a89b8d] mt-2">SCA Certified Q-Grader · Sourcing direct microlots across South India.</p>
+        </div>
+      </div>
+
+      <div class="group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden hover:border-[#d4a373]/50 transition">
+        <div class="h-80 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80"
+               alt="Pastry Chef Ananya" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Executive Pastry Chef</span>
+          <h3 class="font-display text-3xl font-bold italic mt-1">Ananya Kapoor</h3>
+          <p class="text-xs text-[#a89b8d] mt-2">Le Cordon Bleu alumna crafting wild-yeast sourdough & French viennoiserie.</p>
+        </div>
+      </div>
+
+      <div class="group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden hover:border-[#d4a373]/50 transition">
+        <div class="h-80 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
+               alt="Lead Barista Rohan" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Lead Barista Trainer</span>
+          <h3 class="font-display text-3xl font-bold italic mt-1">Rohan Sen</h3>
+          <p class="text-xs text-[#a89b8d] mt-2">Latte-art finalist hosting weekend brewing workshops for coffee lovers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE BREW & MOOD MATCHER -->
+  <section id="matcher" class="max-w-4xl mx-auto px-5 py-12 reveal">
+    <div class="bg-[#16120d] border border-[#d4a373]/25 rounded-3xl p-8 md:p-12 shadow-2xl">
+      <div class="text-center mb-8">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Interactive Sommelier</span>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mt-1">Find Your Perfect <span class="italic text-[#d4a373]">Cup</span></h2>
+        <p class="text-[#a89b8d] text-sm mt-2">Tell us your mood and taste preference — we'll pair you with your signature Velvet Roast order.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-4 mb-6">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-[#a89b8d] mb-2">Current Mood</label>
+          <select id="moodInput" class="w-full bg-[#0b0907] border border-white/15 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-[#d4a373]">
+            <option value="focus">Deep Work / Study Sprint</option>
+            <option value="chill">Slow Evening / Date Night</option>
+            <option value="boost">Instant Morning Energy</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-[#a89b8d] mb-2">Flavor Profile</label>
+          <select id="flavorInput" class="w-full bg-[#0b0907] border border-white/15 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-[#d4a373]">
+            <option value="sweet">Creamy & Sweet</option>
+            <option value="bold">Bold & Classic Espresso</option>
+            <option value="fruity">Light, Iced & Refreshing</option>
+          </select>
+        </div>
+      </div>
+
+      <button onclick="matchBrew()"
+        class="w-full bg-[#d4a373] text-[#0b0907] font-extrabold uppercase tracking-wider py-4 rounded-xl hover:bg-[#e5b88a] transition glow-amber">
+        Reveal My Signature Pairing
+      </button>
+
+      <div id="brewResult" class="hidden mt-6 p-6 rounded-2xl bg-[#d4a373]/10 border border-[#d4a373]/35 text-center">
+        <p class="text-xs uppercase tracking-widest text-[#d4a373] font-bold">Your Curated Order</p>
+        <p id="brewDrink" class="font-display text-3xl font-bold text-white italic mt-1"></p>
+        <p id="brewPair" class="text-sm text-[#e8dfd3] mt-1"></p>
+        <a href="#reserve" class="inline-block mt-3 text-xs font-extrabold uppercase tracking-widest text-[#d4a373] underline">
+          Reserve a Table & Get 20% Off This Order →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D TILT EXPERIENCE PASSES -->
+  <section id="experiences" class="py-24 max-w-6xl mx-auto px-5 reveal">
+    <div class="text-center mb-10">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Signature Passes</span>
+      <h2 class="font-display text-5xl md:text-6xl font-bold mt-1">Stay A Little <span class="italic text-[#d4a373]">Longer</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="tilt-card bg-[#16120d] border border-white/10 rounded-3xl p-8 hover:border-white/30">
+        <div class="tilt-inner">
+          <h3 class="font-display text-2xl font-bold italic mb-2">Study & Sip Pass</h3>
+          <p class="font-display text-5xl font-bold mb-1">₹499</p>
+          <p class="text-xs text-[#a89b8d] mb-6">full day · mezzanine booth</p>
+          <ul class="text-sm text-[#e8dfd3] space-y-3 mb-8">
+            <li>✓ Reserved booth with power outlets</li>
+            <li>✓ Unlimited fiber Wi-Fi all day</li>
+            <li>✓ 2 specialty coffees + 1 butter croissant</li>
+          </ul>
+          <a href="#reserve" class="block text-center border border-white/25 py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider hover:bg-white/10 transition">Book Study Pass</a>
+        </div>
+      </div>
+
+      <div class="tilt-card bg-[#16120d] border-2 border-[#d4a373] rounded-3xl p-8 relative glow-amber">
+        <span class="absolute -top-3.5 right-6 bg-[#d4a373] text-[#0b0907] text-[10px] font-extrabold uppercase tracking-widest px-3.5 py-1 rounded-full">Most Loved</span>
+        <div class="tilt-inner">
+          <h3 class="font-display text-2xl font-bold italic mb-2">Tasting Table for 2</h3>
+          <p class="font-display text-5xl font-bold text-[#d4a373] mb-1">₹1,199</p>
+          <p class="text-xs text-[#a89b8d] mb-6">complete date-night experience</p>
+          <ul class="text-sm text-[#e8dfd3] space-y-3 mb-8">
+            <li>✓ Priority garden courtyard seating</li>
+            <li>✓ 2 signature brews + 2 sourdough plates</li>
+            <li>✓ Shared Espresso Tiramisu dessert</li>
+          </ul>
+          <a href="#reserve" class="block text-center bg-[#d4a373] text-[#0b0907] py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider hover:bg-[#e5b88a] transition">Reserve for Two</a>
+        </div>
+      </div>
+
+      <div class="tilt-card bg-[#16120d] border border-white/10 rounded-3xl p-8 hover:border-white/30">
+        <div class="tilt-inner">
+          <h3 class="font-display text-2xl font-bold italic mb-2">Brew Club Monthly</h3>
+          <p class="font-display text-5xl font-bold mb-1">₹1,999</p>
+          <p class="text-xs text-[#a89b8d] mb-6">per month · 15 cups included</p>
+          <ul class="text-sm text-[#e8dfd3] space-y-3 mb-8">
+            <li>✓ Any 15 handcrafted beverages/month</li>
+            <li>✓ 10% off all bistro food & whole beans</li>
+            <li>✓ Free entry to weekend latte workshops</li>
+          </ul>
+          <a href="#reserve" class="block text-center border border-white/25 py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider hover:bg-white/10 transition">Join Brew Club</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABLE RESERVATION FORM + LIVE SLOT PICKER -->
+  <section id="reserve" class="py-20 px-5 bg-grid">
+    <div class="max-w-xl mx-auto bg-[#16120d] border-2 border-[#d4a373]/40 rounded-3xl p-8 md:p-10 shadow-2xl">
+      <div class="text-center mb-7">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Instant Confirmation</span>
+        <h2 class="font-display text-4xl font-bold italic mt-1">Reserve Your Table</h2>
+        <p class="text-[#a89b8d] text-sm mt-2">Pick a live time slot to generate your digital reservation pass & unlock 20% off your first cup.</p>
+      </div>
+
+      <form id="reserveForm" action="https://formspree.io/f/maejdzeq" method="POST" class="space-y-4">
+        <input id="leadName" type="text" name="name" placeholder="Your Full Name" required
+          class="w-full bg-[#0b0907] border border-white/15 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-[#d4a373]" />
+
+        <input id="leadPhone" type="tel" name="phone" placeholder="WhatsApp Number" required
+          class="w-full bg-[#0b0907] border border-white/15 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-[#d4a373]" />
+
+        <select id="leadSeating" name="seating"
+          class="w-full bg-[#0b0907] border border-white/15 rounded-xl px-4 py-3.5 text-[#cfc4b6] focus:outline-none focus:border-[#d4a373]">
+          <option value="Garden Courtyard (2-4 Guests)">Seating: Garden Courtyard (2–4 Guests)</option>
+          <option value="Work & Sip Mezzanine (Quiet)">Seating: Work & Sip Mezzanine (Quiet)</option>
+          <option value="Indoor Slow Brew Bar">Seating: Indoor Slow Brew Bar</option>
+        </select>
+
+        <!-- Live Slot Picker -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-widest text-[#a89b8d] mb-2">
+            Select Your Arrival Slot
+          </label>
+          <div id="slotGroup" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <button type="button" onclick="selectSlot(this, 'Today · 4:30 PM')"
+              class="slot-btn text-left bg-[#d4a373]/15 border-2 border-[#d4a373] rounded-xl p-3 transition">
+              <p class="text-xs font-extrabold text-white">4:30 PM</p>
+              <p class="text-[10px] text-[#d4a373] font-semibold">3 tables left</p>
+            </button>
+            <button type="button" onclick="selectSlot(this, 'Today · 6:30 PM')"
+              class="slot-btn text-left bg-[#0b0907] border border-white/15 rounded-xl p-3 hover:border-[#d4a373]/60 transition">
+              <p class="text-xs font-extrabold text-white">6:30 PM</p>
+              <p class="text-[10px] text-orange-400 font-semibold">2 tables left</p>
+            </button>
+            <button type="button" onclick="selectSlot(this, 'Today · 8:00 PM')"
+              class="slot-btn text-left bg-[#0b0907] border border-white/15 rounded-xl p-3 hover:border-[#d4a373]/60 transition">
+              <p class="text-xs font-extrabold text-white">8:00 PM</p>
+              <p class="text-[10px] text-[#a89b8d] font-semibold">5 tables left</p>
+            </button>
+          </div>
+          <input type="hidden" id="leadSlot" name="slot" value="Today · 4:30 PM" />
+        </div>
+
+        <button id="submitBtn" type="submit"
+          class="w-full bg-[#d4a373] text-[#0b0907] font-extrabold uppercase tracking-wider py-4 rounded-xl hover:bg-[#e5b88a] transition glow-amber">
+          Generate My Table Pass →
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ROASTERY STORE / CLICKABLE PRODUCT MODAL -->
+  <section id="shop" class="py-24 max-w-7xl mx-auto px-5 reveal">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Brew At Home</span>
+        <h2 class="font-display text-5xl md:text-6xl font-bold mt-1 leading-none">
+          Velvet Roast <span class="italic text-[#d4a373]">Pantry</span>
+        </h2>
+      </div>
+      <p class="text-[#a89b8d] text-sm max-w-md">
+        Tap any roast or brew gear to view tasting notes, grind options, and order straight from our partner store.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div onclick="openProduct('estate')" class="cursor-pointer group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#d4a373] transition">
+        <div>
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80"
+                 alt="Chikmagalur Whole Beans" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-[#d4a373] text-[#0b0907] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">
+              Bestseller
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Velvet Reserve</span>
+            <h3 class="font-display text-2xl font-bold mt-0.5">Chikmagalur Medium Roast</h3>
+            <p class="font-display text-2xl font-bold text-white mt-1">₹549</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-white/5 border border-white/15 text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#d4a373] group-hover:text-[#0b0907] group-hover:border-[#d4a373] transition">
+            View Notes →
+          </button>
+        </div>
+      </div>
+
+      <div onclick="openProduct('frenchpress')" class="cursor-pointer group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#d4a373] transition">
+        <div>
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=80"
+                 alt="Borosilicate French Press" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Brew Gear</span>
+            <h3 class="font-display text-2xl font-bold mt-0.5">French Press (600 ml)</h3>
+            <p class="font-display text-2xl font-bold text-white mt-1">₹1,299</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-white/5 border border-white/15 text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#d4a373] group-hover:text-[#0b0907] group-hover:border-[#d4a373] transition">
+            View Notes →
+          </button>
+        </div>
+      </div>
+
+      <div onclick="openProduct('coldbrew')" class="cursor-pointer group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#d4a373] transition">
+        <div>
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80"
+                 alt="Cold Brew Bags" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-white text-[#0b0907] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">
+              Hostel Pick
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Quick Brew</span>
+            <h3 class="font-display text-2xl font-bold mt-0.5">Cold Brew Steep Bags</h3>
+            <p class="font-display text-2xl font-bold text-white mt-1">₹499</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-white/5 border border-white/15 text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#d4a373] group-hover:text-[#0b0907] group-hover:border-[#d4a373] transition">
+            View Notes →
+          </button>
+        </div>
+      </div>
+
+      <div onclick="openProduct('mug')" class="cursor-pointer group bg-[#16120d] border border-white/10 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#d4a373] transition">
+        <div>
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80"
+                 alt="Matte Ceramic Mug" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#d4a373]">Merchandise</span>
+            <h3 class="font-display text-2xl font-bold mt-0.5">Matte Ceramic Mug</h3>
+            <p class="font-display text-2xl font-bold text-white mt-1">₹399</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-white/5 border border-white/15 text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#d4a373] group-hover:text-[#0b0907] group-hover:border-[#d4a373] transition">
+            View Notes →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div id="productModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4" onclick="if(event.target === this) closeProduct()">
+    <div class="bg-[#16120d] border border-[#d4a373]/30 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl grid md:grid-cols-2 relative">
+      <button onclick="closeProduct()"
+        class="absolute top-4 right-5 z-10 bg-black/60 text-white hover:text-[#d4a373] w-9 h-9 rounded-full flex items-center justify-center text-xl">
+        &times;
+      </button>
+
+      <div class="h-64 md:h-auto bg-[#0b0907]">
+        <img id="pmImg" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="p-7 flex flex-col justify-between">
+        <div>
+          <span id="pmBrand" class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#d4a373]"></span>
+          <h3 id="pmTitle" class="font-display text-3xl font-bold italic leading-tight mt-1"></h3>
+          <p id="pmPrice" class="font-display text-4xl font-bold text-white mt-3"></p>
+          <p id="pmDesc" class="text-sm text-[#a89b8d] mt-4 leading-relaxed"></p>
+        </div>
+
+        <div class="mt-6 space-y-2.5">
+          <a id="pmLink" href="#" target="_blank" rel="nofollow sponsored"
+             class="block text-center bg-[#d4a373] text-[#0b0907] font-extrabold text-xs uppercase tracking-wider py-3.5 rounded-xl hover:bg-[#e5b88a] transition glow-amber">
+            Order Now on WhatsApp / Store ↗
+          </a>
+          <button onclick="closeProduct()"
+             class="block w-full text-center border border-white/15 text-[#cfc4b6] font-bold text-xs uppercase tracking-wider py-3 rounded-xl hover:bg-white/5 transition">
+            Back to Pantry
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE GOOGLE MAPS -->
+  <section id="location" class="max-w-7xl mx-auto px-5 py-20 reveal">
+    <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+      <div class="lg:col-span-5 bg-[#16120d] border border-white/10 rounded-3xl p-8 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#d4a373]">Visit Us</span>
+          <h2 class="font-display text-4xl font-bold italic mt-1 mb-3">Find Velvet Roast</h2>
+          <p class="text-sm text-[#e8dfd3] mb-6">
+            Alpha Commercial Belt, Near Pari Chowk<br />
+            Greater Noida, Uttar Pradesh 201308
+          </p>
+
+          <div class="grid grid-cols-2 gap-3 text-xs mb-6">
+            <div class="bg-[#0b0907] border border-white/10 rounded-2xl p-4">
+              <p class="font-bold text-[#d4a373] mb-1">Free Parking</p>
+              <p class="text-[#a89b8d]">Dedicated car & bike bays outside.</p>
+            </div>
+            <div class="bg-[#0b0907] border border-white/10 rounded-2xl p-4">
+              <p class="font-bold text-[#d4a373] mb-1">High-Speed Wi-Fi</p>
+              <p class="text-[#a89b8d]">300 Mbps fiber across every table.</p>
+            </div>
+            <div class="bg-[#0b0907] border border-white/10 rounded-2xl p-4">
+              <p class="font-bold text-[#d4a373] mb-1">Live Acoustics</p>
+              <p class="text-[#a89b8d]">Fri–Sun evenings from 7:00 PM.</p>
+            </div>
+            <div class="bg-[#0b0907] border border-white/10 rounded-2xl p-4">
+              <p class="font-bold text-[#d4a373] mb-1">Pet Friendly</p>
+              <p class="text-[#a89b8d]">Courtyard welcomes furry friends.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://maps.google.com/?q=Pari+Chowk+Greater+Noida" target="_blank"
+           class="block text-center bg-[#d4a373] text-[#0b0907] font-extrabold text-xs uppercase tracking-wider py-4 rounded-xl hover:bg-[#e5b88a] transition">
+          Open Directions in Google Maps ↗
+        </a>
+      </div>
+
+      <div class="lg:col-span-7 dark-map rounded-3xl overflow-hidden border border-[#d4a373]/25 min-h-[360px] shadow-2xl">
+        <iframe
+          title="Velvet Roast Coffee Greater Noida Location"
+          src="https://maps.google.com/maps?q=Pari+Chowk+Greater+Noida&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          class="w-full h-full min-h-[360px] border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIP DIGITAL RESERVATION PASS MODAL -->
+  <div id="vipModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-5">
+    <div class="bg-[#16120d] border-2 border-[#d4a373] rounded-3xl max-w-md w-full p-8 text-center glow-amber relative">
+      <button onclick="document.getElementById('vipModal').classList.add('hidden')"
+        class="absolute top-4 right-5 text-[#a89b8d] hover:text-white text-2xl">&times;</button>
+
+      <span class="inline-block text-[10px] font-extrabold uppercase tracking-[0.2em] bg-[#d4a373]/15 text-[#d4a373] px-3.5 py-1 rounded-full mb-4">
+        Confirmed Reservation
+      </span>
+      <h3 class="font-display text-4xl font-bold italic text-white leading-none">20% Off Welcome Pass</h3>
+      <p class="text-[#a89b8d] text-xs uppercase tracking-widest mt-1 mb-6">Velvet Roast · Greater Noida</p>
+
+      <div class="bg-[#0b0907] border border-white/10 rounded-2xl p-5 mb-6 text-left space-y-3">
+        <div>
+          <p class="text-[10px] uppercase tracking-widest text-[#a89b8d]">Guest Name</p>
+          <p id="passName" class="font-display text-2xl font-bold text-[#d4a373]"></p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <p class="text-[10px] uppercase tracking-widest text-[#a89b8d]">Seating Zone</p>
+            <p id="passSeating" class="text-xs text-white font-semibold"></p>
+          </div>
+          <div>
+            <p class="text-[10px] uppercase tracking-widest text-[#a89b8d]">Booked Slot</p>
+            <p id="passSlot" class="text-xs text-[#d4a373] font-semibold"></p>
+          </div>
+        </div>
+        <div class="border-t border-white/10 pt-3 flex items-center justify-between">
+          <div>
+            <p class="text-[10px] uppercase tracking-widest text-[#a89b8d]">Table ID</p>
+            <p id="passCode" class="font-mono text-sm text-white font-bold tracking-widest"></p>
+          </div>
+          <span class="text-[10px] font-bold bg-[#d4a373] text-[#0b0907] px-2.5 py-1 rounded">RESERVED</span>
+        </div>
+      </div>
+
+      <a id="waConfirmLink" href="#" target="_blank"
+        class="block w-full bg-[#25D366] text-white font-extrabold uppercase tracking-wider text-xs py-4 rounded-xl hover:opacity-90 transition">
+        Send Table Pass to Café on WhatsApp →
+      </a>
+
+      <div class="mt-4 pt-4 border-t border-white/10">
+        <p class="text-xs text-[#e8dfd3] mb-2.5">
+          <span class="text-[#d4a373] font-bold">Bonus:</span> Bring a friend & you <strong>both get a free sea-salt cookie</strong>.
+        </p>
+        <a id="waShareLink" href="#" target="_blank"
+          class="block w-full border border-white/20 text-white font-bold text-[11px] uppercase tracking-wider py-2.5 rounded-xl hover:bg-white/10 transition">
+          Invite a Friend on WhatsApp ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <section id="faq" class="max-w-3xl mx-auto px-5 py-16 reveal">
+    <h2 class="font-display text-4xl font-bold italic text-center mb-8">Frequently Asked Questions</h2>
+    <div class="space-y-4">
+      <div class="bg-[#16120d] border border-white/10 rounded-2xl p-6">
+        <h3 class="font-bold text-white mb-1">Does Velvet Roast have free Wi-Fi for working?</h3>
+        <p class="text-sm text-[#a89b8d]">Yes. Our Work & Sip mezzanine has 300 Mbps fiber Wi-Fi and power outlets at every booth.</p>
+      </div>
+      <div class="bg-[#16120d] border border-white/10 rounded-2xl p-6">
+        <h3 class="font-bold text-white mb-1">Is there a student discount?</h3>
+        <p class="text-sm text-[#a89b8d]">Yes. Students with a valid college ID get 15% off Monday to Friday before 5:00 PM.</p>
+      </div>
+      <div class="bg-[#16120d] border border-white/10 rounded-2xl p-6">
+        <h3 class="font-bold text-white mb-1">Can I host a birthday or small meetup here?</h3>
+        <p class="text-sm text-[#a89b8d]">Absolutely. Reserve our garden courtyard through the WhatsApp button for groups of 6 to 20 guests.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070504] py-10 px-5">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8f8376]">
+      <p class="font-display text-2xl font-bold italic text-white">Velvet<span class="text-[#d4a373]">Roast</span></p>
+      <p>Alpha Commercial Belt, Greater Noida · Open Daily 8:00 AM – 11:00 PM</p>
+      <p>© 2026 Velvet Roast Coffee. Demo by LeadMint Studio.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Thumb-Bar -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#0b0907]/95 backdrop-blur-xl border-t border-white/15 px-4 py-3 grid grid-cols-2 gap-3">
+    <a href="tel:+919999999999"
+       class="border border-white/25 text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-full text-center">
+      Call Café
+    </a>
+    <a href="#reserve"
+       class="bg-[#d4a373] text-[#0b0907] font-extrabold text-xs uppercase tracking-wider py-3 rounded-full text-center glow-amber">
+      Book Table
+    </a>
+  </div>
+
+  <!-- Desktop Floating WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hi!%20I'd%20like%20to%20reserve%20a%20table%20at%20Velvet%20Roast."
+     target="_blank"
+     class="hidden md:flex fixed bottom-6 right-6 z-40 bg-[#25D366] text-white font-extrabold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full shadow-2xl hover:scale-105 transition">
+    WhatsApp Us
+  </a>
+
+  <!-- AI BARISTA CONCIERGE BUTTON -->
+  <button id="conciergeBtn" onclick="toggleConcierge()"
+    class="fixed bottom-20 md:bottom-6 left-5 z-50 bg-[#d4a373] text-[#0b0907] font-extrabold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full shadow-2xl glow-amber flex items-center gap-2 hover:scale-105 transition">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#0b0907] animate-pulse"></span>
+    AI Barista Desk
+  </button>
+
+  <!-- AI BARISTA CONCIERGE BOX -->
+  <div id="conciergeBox"
+    class="hidden fixed bottom-24 md:bottom-20 left-5 right-5 sm:right-auto sm:w-[380px] z-50 bg-[#16120d] border border-[#d4a373]/40 rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[75vh]">
+    <div class="bg-[#0b0907] border-b border-white/10 px-5 py-4 flex items-center justify-between">
+      <div>
+        <p class="font-display text-xl font-bold italic leading-none text-white">
+          Velvet <span class="text-[#d4a373]">Barista</span>
+        </p>
+        <p class="text-[10px] text-[#a89b8d] uppercase tracking-widest mt-0.5">Instant Order · Table Booking</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="resetConcierge()" title="Restart" class="text-xs text-[#a89b8d] hover:text-white px-2 py-1 rounded border border-white/10">Reset</button>
+        <button onclick="toggleConcierge()" class="text-[#a89b8d] hover:text-[#d4a373] text-2xl leading-none">&times;</button>
+      </div>
+    </div>
+    <div id="chatLog" class="p-4 space-y-3 overflow-y-auto flex-1 text-sm"></div>
+    <div id="chatControls" class="p-4 bg-[#0b0907]/90 border-t border-white/10 space-y-2"></div>
+  </div>
+
+  <script>
+    // 1. Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // 2. Hero Counters
+    document.querySelectorAll('.counter').forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      let count = 0;
+      const step = Math.ceil(target / 40);
+      const timer = setInterval(() => {
+        count += step;
+        if (count >= target) { counter.textContent = target + '+'; clearInterval(timer); }
+        else { counter.textContent = count; }
+      }, 30);
+    });
+
+    // 3. Before/After Slider
+    const baContainer = document.getElementById('baContainer');
+    const baAfter = document.getElementById('baAfter');
+    const baHandle = document.getElementById('baHandle');
+    let isDragging = false;
+    function updateSlider(clientX) {
+      const rect = baContainer.getBoundingClientRect();
+      let percent = ((clientX - rect.left) / rect.width) * 100;
+      percent = Math.max(0, Math.min(100, percent));
+      baAfter.style.clipPath = `inset(0 0 0 ${percent}%)`;
+      baHandle.style.left = `${percent}%`;
+    }
+    baContainer.addEventListener('mousedown', (e) => { isDragging = true; updateSlider(e.clientX); });
+    window.addEventListener('mouseup', () => isDragging = false);
+    window.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
+    baContainer.addEventListener('touchstart', (e) => { isDragging = true; updateSlider(e.touches[0].clientX); });
+    window.addEventListener('touchend', () => isDragging = false);
+    window.addEventListener('touchmove', (e) => { if (isDragging) updateSlider(e.touches[0].clientX); });
+
+    // 4. Menu Filter
+    function filterMenu(category, btn) {
+      document.querySelectorAll('.cls-btn').forEach(b => {
+        b.className = 'cls-btn bg-white/5 border border-white/15 text-[#cfc4b6] text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:border-[#d4a373] transition';
+      });
+      btn.className = 'cls-btn bg-[#d4a373] text-[#0b0907] text-xs font-extrabold uppercase tracking-wider px-4 py-2 rounded-full transition';
+      document.querySelectorAll('.menu-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.cat === category) ? 'flex' : 'none';
+      });
+    }
+
+    // 5. 3D Tilt Cards
+    document.querySelectorAll('.tilt-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateX(${-y * 10}deg) rotateY(${x * 10}deg)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+      });
+    });
+
+    // 6. Interactive Brew Matcher
+    function matchBrew() {
+      const mood = document.getElementById('moodInput').value;
+      const flavor = document.getElementById('flavorInput').value;
+      const pairings = {
+        'focus-sweet': ['Hazelnut Cortado', 'Pair with Belgian Chocolate Croissant'],
+        'focus-bold': ['Double Origin V60 Pour-Over', 'Pair with Truffle Mushroom Tartine'],
+        'focus-fruity': ['Yuzu Espresso Tonic', 'Pair with Pesto Burrata Panini'],
+        'chill-sweet': ['Velvet Gold Cold Brew', 'Pair with Espresso Tiramisu'],
+        'chill-bold': ['Smoked Vanilla Flat White', 'Pair with Dark Ganache Tart'],
+        'chill-fruity': ['Orange Blossom Cold Brew', 'Pair with Lemon Almond Cake'],
+        'boost-sweet': ['Iced Spanish Latte', 'Pair with Butter Croissant'],
+        'boost-bold': ['Classic Doppio Espresso', 'Pair with Smoked Cheese Toastie'],
+        'boost-fruity': ['Cranberry Espresso Fizz', 'Pair with Berry Brioche']
+      };
+      const [drink, pair] = pairings[`${mood}-${flavor}`] || ['Velvet Gold Cold Brew', 'Pair with Truffle Mushroom Tartine'];
+      document.getElementById('brewDrink').textContent = drink;
+      document.getElementById('brewPair').textContent = pair;
+      document.getElementById('brewResult').classList.remove('hidden');
+    }
+
+    // 7. Live Slot Picker
+    function selectSlot(btn, slotText) {
+      document.querySelectorAll('.slot-btn').forEach(b => {
+        b.className = 'slot-btn text-left bg-[#0b0907] border border-white/15 rounded-xl p-3 hover:border-[#d4a373]/60 transition';
+      });
+      btn.className = 'slot-btn text-left bg-[#d4a373]/15 border-2 border-[#d4a373] rounded-xl p-3 transition';
+      document.getElementById('leadSlot').value = slotText;
+    }
+
+    // 8. Pantry Product Modal Data
+    const products = {
+      estate: {
+        brand: 'Velvet Reserve',
+        title: 'Chikmagalur Medium Roast (250g)',
+        price: '₹549',
+        img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=900&q=80',
+        desc: 'Tasting notes of dark cocoa, roasted hazelnut, and brown sugar. Roasted fresh every Tuesday and Friday. Available as whole bean, French press, or espresso grind.',
+        link: 'https://wa.me/919999999999?text=Hi!%20I%20want%20to%20order%20Chikmagalur%20Medium%20Roast%20(250g).'
+      },
+      frenchpress: {
+        brand: 'Brew Gear',
+        title: 'Borosilicate French Press (600ml)',
+        price: '₹1,299',
+        img: 'https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=900&q=80',
+        desc: 'Double-filter stainless steel plunger for clean, full-bodied home coffee in 4 minutes without paper filters.',
+        link: 'https://wa.me/919999999999?text=Hi!%20I%20want%20to%20order%20the%20French%20Press%20(600ml).'
+      },
+      coldbrew: {
+        brand: 'Quick Brew',
+        title: 'Cold Brew Steep Bags (Pack of 5)',
+        price: '₹499',
+        img: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80',
+        desc: 'No equipment needed—just drop one bag into a glass jar of water overnight for smooth, low-acid café cold brew.',
+        link: 'https://wa.me/919999999999?text=Hi!%20I%20want%20to%20order%20Cold%20Brew%20Steep%20Bags.'
+      },
+      mug: {
+        brand: 'Merchandise',
+        title: 'Matte Ceramic Mug (320ml)',
+        price: '₹399',
+        img: 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=80',
+        desc: 'Heat-retaining stoneware mug finished in signature Velvet espresso matte glaze. Dishwasher safe.',
+        link: 'https://wa.me/919999999999?text=Hi!%20I%20want%20to%20order%20the%20Matte%20Ceramic%20Mug.'
+      }
+    };
+    function openProduct(id) {
+      const p = products[id];
+      if (!p) return;
+      document.getElementById('pmImg').src = p.img;
+      document.getElementById('pmImg').alt = p.title;
+      document.getElementById('pmBrand').textContent = p.brand;
+      document.getElementById('pmTitle').textContent = p.title;
+      document.getElementById('pmPrice').textContent = p.price;
+      document.getElementById('pmDesc').textContent = p.desc;
+      document.getElementById('pmLink').href = p.link;
+      document.getElementById('productModal').classList.remove('hidden');
+    }
+    function closeProduct() { document.getElementById('productModal').classList.add('hidden'); }
+
+    // 9. Form Submit -> Formspree + Digital Pass Modal
+    document.getElementById('reserveForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const name = document.getElementById('leadName').value.trim();
+      const phone = document.getElementById('leadPhone').value.trim();
+      const seating = document.getElementById('leadSeating').value;
+      const slot = document.getElementById('leadSlot').value;
+
+      btn.textContent = 'Reserving Table...';
+      btn.disabled = true;
+
+      try {
+        await fetch(this.action, { method: 'POST', body: new FormData(this), headers: { 'Accept': 'application/json' } });
+      } catch (err) { console.log(err); }
+
+      const code = 'VR-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('passName').textContent = name;
+      document.getElementById('passSeating').textContent = seating;
+      document.getElementById('passSlot').textContent = slot;
+      document.getElementById('passCode').textContent = code;
+
+      const msg = encodeURIComponent(`Hi Velvet Roast! My table pass is ${code} for ${name}. Slot: ${slot}. Seating: ${seating}. Phone: ${phone}`);
+      document.getElementById('waConfirmLink').href = `https://wa.me/919999999999?text=${msg}`;
+
+      const shareMsg = encodeURIComponent(`Hey! Let's grab coffee at Velvet Roast — reserve using my link and we both get a free cookie: ${window.location.href}`);
+      document.getElementById('waShareLink').href = `https://wa.me/?text=${shareMsg}`;
+
+      document.getElementById('vipModal').classList.remove('hidden');
+      btn.textContent = 'Generate My Table Pass →';
+      btn.disabled = false;
+      this.reset();
+    });
+
+    // 10. AI Barista Concierge Widget
+    const state = { mood: '', drinkType: '' };
+    function toggleConcierge() {
+      const box = document.getElementById('conciergeBox');
+      const isHidden = box.classList.contains('hidden');
+      box.classList.toggle('hidden');
+      if (isHidden && document.getElementById('chatLog').innerHTML.trim() === '') startConcierge();
+    }
+    function addBotMsg(html) {
+      const log = document.getElementById('chatLog');
+      log.innerHTML += `<div class="bg-[#211a13] border border-white/10 text-[#e8dfd3] rounded-2xl rounded-tl-sm px-4 py-3 leading-relaxed">${html}</div>`;
+      log.scrollTop = log.scrollHeight;
+    }
+    function addUserMsg(text) {
+      const log = document.getElementById('chatLog');
+      log.innerHTML += `<div class="bg-[#d4a373] text-[#0b0907] font-semibold rounded-2xl rounded-tr-sm px-4 py-2.5 ml-auto max-w-[85%] w-fit">${text}</div>`;
+      log.scrollTop = log.scrollHeight;
+    }
+    function resetConcierge() {
+      document.getElementById('chatLog').innerHTML = '';
+      startConcierge();
+    }
+    function startConcierge() {
+      addBotMsg("Hey! Welcome to <strong>Velvet Roast</strong>. What are you dropping in for today?");
+      document.getElementById('chatControls').innerHTML = `
+        <button onclick="setMood('Work & Wi-Fi')" class="w-full bg-[#d4a373] text-[#0b0907] font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl hover:bg-[#e5b88a] transition">Quiet Work / Study</button>
+        <button onclick="setMood('Date / Hangout')" class="w-full bg-white/5 border border-white/15 text-white font-bold text-xs uppercase tracking-wider py-3 rounded-xl hover:border-[#d4a373] transition">Date / Evening Hangout</button>
+      `;
+    }
+    function setMood(mood) {
+      state.mood = mood;
+      addUserMsg(mood);
+      addBotMsg("Nice! Do you prefer <strong>Hot Espresso</strong>, <strong>Iced Cold Brew</strong>, or <strong>Just Food & Desserts</strong>?");
+      document.getElementById('chatControls').innerHTML = `
+        <div class="grid grid-cols-3 gap-2">
+          <button onclick="finishChat('Hot Espresso')" class="bg-white/5 border border-white/15 text-white font-bold text-[11px] py-2.5 rounded-xl hover:border-[#d4a373] transition">Hot</button>
+          <button onclick="finishChat('Iced Brew')" class="bg-white/5 border border-white/15 text-white font-bold text-[11px] py-2.5 rounded-xl hover:border-[#d4a373] transition">Iced</button>
+          <button onclick="finishChat('Food/Dessert')" class="bg-white/5 border border-white/15 text-white font-bold text-[11px] py-2.5 rounded-xl hover:border-[#d4a373] transition">Food</button>
+        </div>
+      `;
+    }
+    function finishChat(type) {
+      state.drinkType = type;
+      addUserMsg(type);
+      const waMsg = encodeURIComponent(`Hi Velvet Roast! I'd like to reserve a spot for ${state.mood}. Craving: ${state.drinkType}.`);
+      addBotMsg(`Perfect match! Click below to hold a table and grab <strong>20% off</strong> your ${type} order on WhatsApp:`);
+      document.getElementById('chatControls').innerHTML = `
+        <a href="https://wa.me/919999999999?text=${waMsg}" target="_blank" class="block w-full text-center bg-[#25D366] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 rounded-xl hover:opacity-90 transition">
+          Confirm Table on WhatsApp →
+        </a>
+        <button onclick="resetConcierge()" class="w-full text-[11px] text-[#a89b8d] hover:text-white pt-1">Start Over</button>
+      `;
+    }
+  </script>
+</body>
+</html>
